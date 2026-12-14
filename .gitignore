@@ -1,0 +1,46 @@
+# Keep vendored Go dependencies visible despite global rules such as *.com.
+!/vendor/
+!/vendor/*.com/
+
+# Local builds and Go workspaces
+/bin/
+/dist/
+/tmp/
+/zaip
+/zaip.exe
+/go.work
+/go.work.sum
+
+# Test binaries, coverage and profiling
+*.test
+*.test.exe
+*.out
+*.prof
+*.pprof
+*.cover
+coverage.html
+/coverage/
+__debug_bin*
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.pub
+
+# Local archives and temporary zaip outputs
+*.age
+*.zip
+.zaip-*
